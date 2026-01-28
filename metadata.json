@@ -1,0 +1,7 @@
+{
+  "name": "Petualangan Membaca Kiko",
+  "description": "Aplikasi asesmen membaca interaktif untuk siswa kelas 2 SD menggunakan AI untuk memberikan umpan balik langsung dan laporan perkembangan.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
